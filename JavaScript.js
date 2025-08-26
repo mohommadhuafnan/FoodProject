@@ -173,3 +173,75 @@ newsletterForm.addEventListener("submit", (e) => {
   );
   newsletterForm.reset();
 });
+
+document.getElementById("contactForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+  let isValid = true;
+
+  // Validate first name
+  const firstName = document.getElementById("firstName");
+  const firstNameError = document.getElementById("firstNameError");
+  if (!firstName.value.trim()) {
+    firstNameError.style.display = "block";
+    isValid = false;
+  } else {
+    firstNameError.style.display = "none";
+  }
+
+  // Validate last name
+  const lastName = document.getElementById("lastName");
+  const lastNameError = document.getElementById("lastNameError");
+  if (!lastName.value.trim()) {
+    lastNameError.style.display = "block";
+    isValid = false;
+  } else {
+    lastNameError.style.display = "none";
+  }
+
+  // Validate email
+  const email = document.getElementById("email");
+  const emailError = document.getElementById("emailError");
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailPattern.test(email.value)) {
+    emailError.style.display = "block";
+    isValid = false;
+  } else {
+    emailError.style.display = "none";
+  }
+
+  // Validate phone
+  const phone = document.getElementById("phone");
+  const phoneError = document.getElementById("phoneError");
+  const phonePattern = /^[\+]?[1-9][\d]{0,15}$/;
+  if (!phonePattern.test(phone.value.replace(/[\s\-\(\)]/g, ""))) {
+    phoneError.style.display = "block";
+    isValid = false;
+  } else {
+    phoneError.style.display = "none";
+  }
+
+  // Validate subject
+  const subject = document.getElementById("subject");
+  const subjectError = document.getElementById("subjectError");
+  if (!subject.value) {
+    subjectError.style.display = "block";
+    isValid = false;
+  } else {
+    subjectError.style.display = "none";
+  }
+
+  // Validate message
+  const message = document.getElementById("message");
+  const messageError = document.getElementById("messageError");
+  if (!message.value.trim()) {
+    messageError.style.display = "block";
+    isValid = false;
+  } else {
+    messageError.style.display = "none";
+  }
+
+  if (isValid) {
+    alert("Form submitted successfully!");
+    this.reset();
+  }
+});

@@ -61,8 +61,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 1000;
-  padding: auto
-  ;
+  padding: auto;
   transition: var(--transition);
 }
 
@@ -82,7 +81,6 @@ header {
   width: 230px;
   height: 100px;
   object-fit: cover;
-
 }
 
 nav ul {
@@ -164,7 +162,7 @@ nav a:hover:after {
   color: var(--text);
 }
 
-.theme-toggle i{
+.theme-toggle i {
   margin-left: 5px;
 }
 
@@ -469,6 +467,81 @@ nav a:hover:after {
   margin: 0;
   font-size: 0.8rem;
   color: #777;
+}
+
+/* Contact form styles */
+.contact-form {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  margin: 0 auto;
+  margin-bottom: 50px;
+}
+
+.contact-form h2 {
+  color: #ff7b54;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #555;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.form-group textarea {
+  min-height: 150px;
+}
+
+.name-fields {
+  display: flex;
+  gap: 15px;
+}
+
+.name-fields .form-group {
+  flex: 1;
+}
+
+.error {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 5px;
+  display: none;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  background: #ff7b54;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #ff9b6a;
 }
 
 /* Newsletter */
