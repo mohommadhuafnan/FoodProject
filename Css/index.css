@@ -543,6 +543,25 @@ nav a:hover:after {
 .btn:hover {
   background: #ff9b6a;
 }
+/* Mobile Responsive Styles */
+@media (max-width: 600px) {
+  .form-container {
+    padding: 20px;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .name-fields {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  input,
+  select,
+  textarea {
+    padding: 14px;
+  }
+}
 
 /* Newsletter */
 .newsletter {
